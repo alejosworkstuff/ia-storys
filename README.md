@@ -57,6 +57,7 @@ npm install
 cp .env.example .env
 # set GROQ_API_KEY (or AI_API_KEY) + DATABASE_URL
 npm run db:setup && npm run db:ingest
+npm install --global vercel
 npm run dev
 ```
 
